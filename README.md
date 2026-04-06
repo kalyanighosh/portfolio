@@ -5,11 +5,12 @@ A modern frontend portfolio built with **React** and **Material UI**, showcasing
 ---
 
 ## 🔗 Live Demo
-
+https://vercel.com/kalyani-ghosh/portfolio
 
 ---
 
 ## 📸 Preview
+<img width="1656" height="745" alt="image" src="https://github.com/user-attachments/assets/97869c4d-9c9f-4f0f-85f0-99e49a72f2f9" />
 
 ---
 
