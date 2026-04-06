@@ -124,7 +124,7 @@ const Contact: React.FC = () => {
           {/* CONTACT CARDS */}
           <AnimatedSection>
             <Grid container spacing={3} justifyContent="center" sx={{ mb: 6 }}>
-              {CONTACT_INFO.map((info, i) => (
+              {CONTACT_INFO.map((info) => (
                 <Grid
                   item
                   xs={12}

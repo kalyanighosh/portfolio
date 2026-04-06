@@ -1,6 +1,7 @@
 import { useMemo, useRef, useCallback } from 'react';
 import { Box, Container, Typography, Button, Stack, Chip, Grid } from '@mui/material';
 import { motion } from 'framer-motion';
+import type { Variants } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { HERO_ROLES } from '../data/portfolio';
 import heroImg from '../assets/hero.png';
@@ -124,7 +125,7 @@ const Hero: React.FC = () => {
     return seq;
   }, []);
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -132,7 +133,7 @@ const Hero: React.FC = () => {
     },
   };
 
-  const childVariants = {
+  const childVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: {
       opacity: 1,

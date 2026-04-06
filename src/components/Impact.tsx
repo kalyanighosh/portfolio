@@ -72,7 +72,7 @@ const AnimatedCounter: React.FC<{ value: string; duration?: number }> = ({
 };
 
 const Impact: React.FC = () => {
-  const renderCard = (metric: any, i: number) => (
+  const renderCard = (metric: (typeof IMPACT_METRICS)[0], i: number) => (
     <AnimatedSection delay={0.12 * i}>
       <motion.div whileHover={{ y: -8, scale: 1.02 }}>
         {/* FIXED SIZE WRAPPER */}

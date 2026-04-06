@@ -167,7 +167,7 @@ const ParticleCanvas: React.FC = () => {
       ctx.shadowBlur = 0;
     }
 
-    animationRef.current = requestAnimationFrame(animate);
+    animationRef.current = requestAnimationFrame(animateCanvas);
   }, []);
 
   useEffect(() => {
